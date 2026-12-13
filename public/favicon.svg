@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Archival navy tile -->
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#0F1C34" />
+  <!-- Hand-drawn sketchy inner frame -->
+  <path
+    d="M11 14.5C11.2 11.4 13.5 9.8 17.5 9.6C28 9.2 38.5 9.4 47.8 9.9C51.6 10.1 54.1 12.1 54.2 16.2C54.5 27.1 54.2 38.2 53.8 48.2C53.6 52 51.3 54.2 47.2 54.3C36.8 54.6 25.4 54.4 16.4 54C12.5 53.8 10.4 51.5 10.3 47.5C10.1 37.2 10.6 25.4 11 14.5Z"
+    stroke="#263B66"
+    stroke-width="1.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Cobalt doodle shadow stroke for D -->
+  <path
+    d="M23.5 18.5C23.1 27.2 23.4 36.8 23.7 45.8M21.2 19.6C28.8 18.2 38.8 19.2 42.6 25.4C46.2 31.3 44.8 40.4 38.4 44.2C33.6 47 26.8 46.6 21.8 45.8"
+    stroke="#1B4FD8"
+    stroke-width="4.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    transform="translate(2.5 2)"
+  />
+  <!-- Main hand-drawn white fountain-pen doodle D -->
+  <path
+    d="M22.2 17.8C21.8 26.8 22.1 36.8 22.5 46.2M19.8 19.2C27.9 17.6 38.2 18.7 42.1 25C45.8 31 44.3 40.3 37.8 44.1C32.9 47 26 46.5 20.6 45.7"
+    stroke="#FFFFFF"
+    stroke-width="4.2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Subtle sketch double-line flourish inside D -->
+  <path
+    d="M26.2 23.2C31.2 22.7 36.5 24.4 38.2 28.6C39.8 32.5 38.5 37.9 34.4 40.2"
+    stroke="#8FB2FF"
+    stroke-width="1.6"
+    stroke-linecap="round"
+    stroke-dasharray="3 3.5"
+  />
+  <!-- Playful verdigris doodle star/sparkle -->
+  <path
+    d="M47.5 15.5L48.5 18.5L51.5 19.5L48.5 20.5L47.5 23.5L46.5 20.5L43.5 19.5L46.5 18.5L47.5 15.5Z"
+    fill="#10B981"
+  />
+</svg>

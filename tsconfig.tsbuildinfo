@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/bragdocview.tsx","./src/components/unwrappedview.tsx","./src/data/samples.ts","./src/lib/markdown.ts","./src/types/dossier.ts","./netlify/functions/docs.ts","./netlify/functions/generate.ts"],"version":"5.9.3"}
